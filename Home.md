@@ -3,25 +3,26 @@
 
 ![cool_doge](https://github.com/user-attachments/assets/6fdeaaf2-b1a2-48a7-b182-0fb90c997326)
 
-</div>
+<a href="https://clovapatra.com" style="font-size: 30px;">서비스 바로가기(https://clovapatra.com)</a>
 
-> 배포 링크(예시) <br /> > **https://clovapatra.com**
+</div>
 
 <br/>
 
-<p align=center>
-  <a href="https://github.com/orgs/boostcampwm-2024/projects/115/views/1">백로그</a>
-  &nbsp; | &nbsp;
-  <a href="#">기획서</a>   &nbsp; | &nbsp;
-  <a href="https://www.figma.com/design/QLezQThWvizcTpStSuz9Ls/%EC%95%88%EB%85%95!-%ED%81%B4%EB%A1%9C%EB%B0%94%ED%8C%8C%ED%8A%B8%EB%9D%BC?node-id=0-1&t=kwarK78fi07sjUto-1">Figma</a> 
-  <br />
-  <a href="#">그라운드 룰</a>
-  &nbsp; | &nbsp; 
-  <a href="#">개발 위키</a>
+<p align=center style="font-size: 30px;">
+    <a href="https://github.com/orgs/boostcampwm-2024/projects/115/views/1">백로그 </a>
+    &nbsp; | &nbsp;
+    <a href="#" style="font-size: 30px;">기획서</a>
+    &nbsp; | &nbsp;
+    <a href="https://www.figma.com/design/QLezQThWvizcTpStSuz9Ls/%EC%95%88%EB%85%95!-%ED%81%B4%EB%A1%9C%EB%B0%94%ED%8C%8C%ED%8A%B8%EB%9D%BC?node-id=0-1&t=kwarK78fi07sjUto-1">Figma</a> 
+    &nbsp; | &nbsp;
+    <a href="https://github.com/boostcampwm-2024/web19-boostproject/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">그라운드 룰</a>
 </p>
 
+<br>
+
 <div align=center>
-    <a href="https://hits.seeyoufarm.com"><img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fboostcampwm-2024%2Fweb19-boostproject&count_bg=%2379C83D&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false"/></a>
+    <a href="https://hits.seeyoufarm.com"><img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fboostcampwm-2024%2Fweb19-boostproject&count_bg=%2379C83D&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false" width="150px"/></a>
 </div>
 
 ## 📄 목차

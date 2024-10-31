@@ -31,4 +31,4 @@ gitGraph
 
 ## 머지 전략
 
-- \***\*Rebase and Merge\*\***를 기본으로 사용한다.
+- **Rebase and Merge**를 기본으로 사용한다.

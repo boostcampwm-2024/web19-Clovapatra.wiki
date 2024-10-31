@@ -76,7 +76,7 @@
 
 ## 🏛️ 시스템 아키텍처
 
-![시스템 아키텍처](https://github.com/boostcampwm2023/web01-GitChallenge/assets/96400112/d94724b8-a7a7-48e6-bba8-891bc7bfd696)
+![시스템 아키텍처](https://github.com/user-attachments/assets/79a3f4c1-c325-4678-9316-42a69087abd1)
 
 <br />
 

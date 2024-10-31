@@ -6,45 +6,36 @@
 
 ## 협업 방식
 
-🔒 [Convention]()  
-🌳 [Git Branch 전략]()
+🔒 [Convention](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/Convention)  
+🌳 [Git Branch 전략](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/Git-Branch-%EC%A0%84%EB%9E%B5)
 
 # 개발 문서
 
 🌳 [Trouble Shooting]()  
-🌳 [학습 메모]()
+🌳 [기술 공유]()
 
-## 데일리 스크럼
+## 회의록
 
-📆 [데일리 스크럼 캘린더](https://github.com/boostcampwm-2024/web19-boostproject/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EC%BA%98%EB%A6%B0%EB%8D%94)  
-🖤 [데일리 스크럼 템플릿]()
-
-## 회고
-
-🤍 [Week0 회고]()  
-❤️ [Week1 회고]()  
-🧡 [Week2 회고]()  
-💛 [Week3 회고]()  
-💚 [Week4 회고]()  
-💙 [Week5 회고]()  
+📆 [회의록 캘린더](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%BA%98%EB%A6%B0%EB%8D%94)  
+🖤 [데일리 스크럼 템플릿]()  
 🖤 [회고 템플릿]()
 
 ## 멘토링
 
-0️⃣ [0주차 멘토링 일지]()  
-1️⃣ [1주차 멘토링 일지]()  
-2️⃣ [2주차 멘토링 일지]()  
-3️⃣ [3주차 멘토링 일지]()  
-4️⃣ [4주차 멘토링 일지]()  
-5️⃣ [5주차 멘토링 일지]()  
+0️⃣ [0주차 멘토링 일지](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/Week0-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)  
+1️⃣ [1주차 멘토링 일지](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/Week1-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)  
+2️⃣ [2주차 멘토링 일지](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/Week2-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)  
+3️⃣ [3주차 멘토링 일지](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/Week3-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)  
+4️⃣ [4주차 멘토링 일지](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/Week4-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)  
+5️⃣ [5주차 멘토링 일지](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/Week5-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)  
 🖤 [멘토링 일지 템플릿]()
 
 ## 발표
 
-0️⃣ [0주차 발표]()  
-1️⃣ [1주차 발표]()  
-2️⃣ [2주차 발표]()  
-3️⃣ [3주차 발표]()  
-4️⃣ [4주차 발표]()  
-5️⃣ [5주차 발표]()  
+0️⃣ [0주차 발표](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/Week0-%EB%B0%9C%ED%91%9C)  
+1️⃣ [1주차 발표](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/Week1-%EB%B0%9C%ED%91%9C)  
+2️⃣ [2주차 발표](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/Week2-%EB%B0%9C%ED%91%9C)  
+3️⃣ [3주차 발표](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/Week3-%EB%B0%9C%ED%91%9C)  
+4️⃣ [4주차 발표](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/Week4-%EB%B0%9C%ED%91%9C)  
+5️⃣ [5주차 발표](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/Week5-%EB%B0%9C%ED%91%9C)  
 🖤 [발표 자료 템플릿]()

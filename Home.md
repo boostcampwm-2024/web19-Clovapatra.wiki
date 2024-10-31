@@ -3,18 +3,18 @@
 
 ![cool_doge](https://github.com/user-attachments/assets/6fdeaaf2-b1a2-48a7-b182-0fb90c997326)
 
-<a href="https://clovapatra.com" style="font-size: 30px;">서비스 바로가기(https://clovapatra.com)</a>
+<a href="https://clovapatra.com">서비스 바로가기(https://clovapatra.com)</a>
 
 </div>
 
 <br/>
 
-<p align=center style="font-size: 30px;">
+<p align=center>
     <a href="https://github.com/orgs/boostcampwm-2024/projects/115/views/1">백로그 </a>
     &nbsp; | &nbsp;
-    <a href="#" style="font-size: 30px;">기획서</a>
+    <a href="#">기획서</a>
     &nbsp; | &nbsp;
-    <a href="https://www.figma.com/design/QLezQThWvizcTpStSuz9Ls/%EC%95%88%EB%85%95!-%ED%81%B4%EB%A1%9C%EB%B0%94%ED%8C%8C%ED%8A%B8%EB%9D%BC?node-id=0-1&t=kwarK78fi07sjUto-1">Figma</a> 
+    <a href="#">Figma</a> 
     &nbsp; | &nbsp;
     <a href="https://github.com/boostcampwm-2024/web19-boostproject/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">그라운드 룰</a>
 </p>

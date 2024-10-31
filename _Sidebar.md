@@ -17,7 +17,7 @@
 ## 회의록
 
 📆 [회의록 캘린더](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%BA%98%EB%A6%B0%EB%8D%94)  
-🖤 [데일리 스크럼 템플릿]()  
+🖤 [데일리 스크럼 템플릿](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%85%9C%ED%94%8C%EB%A6%BF)  
 🖤 [회고 템플릿]()
 
 ## 멘토링

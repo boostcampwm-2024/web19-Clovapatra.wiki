@@ -1,18 +1,20 @@
-AGT(Automatic Git & Github Tool)는 GitHub Issue 기반의 브랜치 관리를 자동화하는 도구입니다.
+AGT(Automatic Git & Github Tool)는 GitHub Issue 기반의 브랜치 관리와 PR 생성을 자동화하는 도구입니다.
 
 ## 📋 목차
 - [사전 준비사항](#사전-준비사항)
 - [설치 방법](#설치-방법)
   - [MacOS](#-macos)
   - [Windows](#-windows)
-- [사용 방법](#사용-방법)
-- [명령어 설명](#명령어-설명)
+- [명령어](#명령어)
 - [동작 예시](#동작-예시)
 - [문제 해결](#문제-해결)
 
 ## 사전 준비사항
 - Git이 설치되어 있어야 합니다
 - GitHub 계정이 필요합니다
+- 프로젝트에 dev-fe와 dev-be 브랜치가 존재해야 합니다
+- `.github/CODEOWNERS` 파일이 설정되어 있어야 합니다
+- `.github/pull_request_template.md` 파일이 설정되어 있어야 합니다
 
 ## 설치 방법
 
@@ -101,7 +103,7 @@ AGT(Automatic Git & Github Tool)는 GitHub Issue 기반의 브랜치 관리를 �
    mkdir "$env:USERPROFILE\agt-tool"
    
    # 스크립트 다운로드
-   Invoke-WebRequest -Uri "https://raw.githubusercontent.com/boostcampwm-2024/web19-Clovapatra/refs/heads/main/.agt/agt.ps1"
+   Invoke-WebRequest -Uri "https://raw.githubusercontent.com/boostcampwm-2024/web19-Clovapatra/refs/heads/main/.agt/agt.ps1" -OutFile "$env:USERPROFILE\agt-tool\agt.ps1"
    ```
 
 4. **환경변수 설정**
@@ -124,10 +126,18 @@ AGT(Automatic Git & Github Tool)는 GitHub Issue 기반의 브랜치 관리를 �
    Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
    ```
 
-## 명령어 설명
+## 명령어
 
 ### 🔍 `agt list`
 현재 저장소의 모든 이슈를 번호 순으로 정렬하여 보여줍니다.
+```bash
+$ agt list
+=== Open Issues ===
+#2   [BE] 새로운 게임방을 생성한다.
+#4   [BE] 개설된 게임방의 목록을 가져온다.
+#8   [FE] 게임방 컴포넌트 생성
+#9   [BE] 닉네임을 설정한다
+```
 
 ### 🌿 `agt branch`
 이슈 번호를 입력받아 해당 이슈의 제목을 기반으로 새로운 브랜치를 생성합니다.
@@ -136,36 +146,31 @@ AGT(Automatic Git & Github Tool)는 GitHub Issue 기반의 브랜치 관리를 �
   - FE 이슈: `dev-fe`
   - BE 이슈: `dev-be`
 
-## 동작 예시
-
-### MacOS
 ```bash
-# 이슈 목록 조회
-$ agt list
-#1 [FE] 로그인 페이지 구현
-#2 [BE] 사용자 인증 API 개발
-#3 [FE] 회원가입 폼 유효성 검사
-
-# 브랜치 생성
 $ agt branch
-Select issue number: 1
-Creating and switching to branch: feature-fe-#1 from dev-fe
-Successfully created and switched to branch: feature-fe-#1
+=== Open Issues ===
+#2   [BE] 새로운 게임방을 생성한다.
+#4   [BE] 개설된 게임방의 목록을 가져온다.
+#8   [FE] 게임방 컴포넌트 생성
+#9   [BE] 닉네임을 설정한다
+Select issue number: 2
+Creating and switching to branch: feature-be-#2 from dev-be
+Successfully created and switched to branch: feature-be-#2
 ```
 
-### Windows
-```powershell
-# 이슈 목록 조회
-PS C:\project> agt list
-#1 [FE] 로그인 페이지 구현
-#2 [BE] 사용자 인증 API 개발
-#3 [FE] 회원가입 폼 유효성 검사
+### 🔀 `agt pr`
+현재 feature 브랜치에서 PR을 자동으로 생성합니다.
+- PR 제목은 이슈 제목과 동일하게 설정됩니다
+- 리뷰어는 CODEOWNERS 파일에서 자동으로 설정됩니다 (본인 제외)
+- PR 템플릿이 자동으로 적용되며 이슈 번호가 자동 입력됩니다
+- PR이 이슈와 연동되어 merge 시 자동으로 이슈가 close됩니다
 
-# 브랜치 생성
-PS C:\project> agt branch
-Select issue number: 1
-Creating and switching to branch: feature-fe-#1 from dev-fe
-Successfully created and switched to branch: feature-fe-#1
+```bash
+$ agt pr
+Creating PR with title: [BE] 새로운 게임방을 생성한다.
+Base branch: dev-be
+Reviewers: @reviewer1,@reviewer2
+Successfully created PR for issue #2
 ```
 
 ## 문제 해결
@@ -190,6 +195,18 @@ Successfully created and switched to branch: feature-fe-#1
    ```
    ➡️ 해결: 이슈 제목 형식을 `[FE]` 또는 `[BE]`로 시작하도록 수정
 
+4. **소스 브랜치가 없는 경우**
+   ```
+   Error: Source branch 'dev-fe' does not exist
+   ```
+   ➡️ 해결: 해당하는 dev-fe 또는 dev-be 브랜치가 존재하는지 확인
+
+5. **feature 브랜치가 아닌 곳에서 PR 생성 시도**
+   ```
+   Error: Current branch is not a feature branch
+   ```
+   ➡️ 해결: feature-fe-#번호 또는 feature-be-#번호 형식의 브랜치에서만 PR 생성 가능
+
 ### 🔄 권한 문제 해결
 
 #### MacOS
@@ -200,14 +217,6 @@ chmod +x ~/agt-tool/agt.sh
 
 #### Windows
 ```powershell
-# PowerShell 실행 정책 변경 (관리자 권한 필요)
+# PowerShell 실행 정책 변경
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
 ```
-
-### 🔄 Windows에서 'agt' 명령어가 인식되지 않는 경우
-1. PowerShell을 완전히 종료했다가 다시 실행
-2. 환경 변수가 제대로 설정되었는지 확인:
-   ```powershell
-   $env:Path -split ';'
-   ```
-   위 명령어를 실행했을 때 `%USERPROFILE%\agt-tool` 또는 실제 경로가 목록에 있어야 함

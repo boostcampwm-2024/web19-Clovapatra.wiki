@@ -1,5 +1,3 @@
-# 🛠️ AGT - Automatic Git & Github Tool
-
 AGT(Automatic Git & Github Tool)는 GitHub Issue 기반의 브랜치 관리를 자동화하는 도구입니다.
 
 ## 📋 목차

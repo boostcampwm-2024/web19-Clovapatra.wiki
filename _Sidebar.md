@@ -12,7 +12,8 @@
 # 개발 문서
 
 🌳 [Trouble Shooting]()  
-🌳 [기술 공유]()
+🌳 [기술 공유]()  
+🛠️ [AGT - Automatic Git & Github Tool](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/%F0%9F%9B%A0%EF%B8%8F-AGT-%E2%80%90-Automatic-Git-&-Github-Tool)
 
 ## 회의록
 

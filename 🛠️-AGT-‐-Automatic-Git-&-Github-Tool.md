@@ -104,7 +104,12 @@ AGT(Automatic Git & Github Tool)는 GitHub Issue 기반의 브랜치 관리와 P
    
    # 스크립트 다운로드
    Invoke-WebRequest -Uri "https://raw.githubusercontent.com/boostcampwm-2024/web19-Clovapatra/refs/heads/main/.agt/agt.ps1" -OutFile "$env:USERPROFILE\agt-tool\agt.ps1"
-   ```
+   
+   # agt.cmd 파일 생성 (PowerShell 스크립트를 cmd 명령어로 실행하기 위한 래퍼)
+   @"
+   @echo off
+   powershell -ExecutionPolicy RemoteSigned -File "%USERPROFILE%\agt-tool\agt.ps1" %*
+   "@ | Out-File -FilePath "$env:USERPROFILE\agt-tool\agt.cmd" -Encoding ascii
 
 4. **환경변수 설정**
    
@@ -124,6 +129,12 @@ AGT(Automatic Git & Github Tool)는 GitHub Issue 기반의 브랜치 관리와 P
    c. PowerShell 실행 정책 설정:
    ```powershell
    Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+   ```
+5. **설치 확인**
+
+   a. 새로운 터미널 창을 열고 다음 명령어로 AGT가 정상적으로 설치되었는지 확인:
+   ```powershell
+   agt --help
    ```
 
 ## 명령어
@@ -160,10 +171,10 @@ Successfully created and switched to branch: feature-be-#2
 
 ### 🔀 `agt pr`
 현재 feature 브랜치에서 PR을 자동으로 생성합니다.
-- PR 제목은 이슈 제목과 동일하게 설정됩니다
-- 리뷰어는 CODEOWNERS 파일에서 자동으로 설정됩니다 (본인 제외)
-- PR 템플릿이 자동으로 적용되며 이슈 번호가 자동 입력됩니다
-- PR이 이슈와 연동되어 merge 시 자동으로 이슈가 close됩니다
+- PR 제목은 이슈 제목과 동일하게 설정됩니다.
+- Reviewer는 CODEOWNERS 파일에서 본인을 제외한 모든 사람으로 설정됩니다.
+- Assignees는 본인으로 설정됩니다.
+- PR 템플릿이 자동으로 적용되며 이슈 번호가 자동 입력됩니다.
 
 ```bash
 $ agt pr

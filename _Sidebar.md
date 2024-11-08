@@ -34,9 +34,8 @@
 ## 발표
 
 0️⃣ [0주차 발표](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/Week0-%EB%B0%9C%ED%91%9C)  
-1️⃣ [1주차 발표](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/Week1-%EB%B0%9C%ED%91%9C)  
+1️⃣ [1주차 발표](https://www.miricanvas.com/v/13vfwha)  
 2️⃣ [2주차 발표](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/Week2-%EB%B0%9C%ED%91%9C)  
 3️⃣ [3주차 발표](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/Week3-%EB%B0%9C%ED%91%9C)  
 4️⃣ [4주차 발표](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/Week4-%EB%B0%9C%ED%91%9C)  
 5️⃣ [5주차 발표](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/Week5-%EB%B0%9C%ED%91%9C)  
-🖤 [발표 자료 템플릿]()

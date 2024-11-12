@@ -6,7 +6,7 @@ sequenceDiagram
     participant C1 as Client 1
     participant SS as Signaling Server
     participant C2 as Client 2
-    
+
     Note over C1,C2: 1. 음성 채팅방 입장 단계
 
     C1->>C1: Request microphone permission
@@ -106,12 +106,13 @@ sequenceDiagram
     activate SS
     SS-->>C1: user_disconnected
     deactivate SS
-    
+
     C1->>C1: Clean up connection
     activate C1
     Note right of C1: Peer Connection 정리<br/>오디오 엘리먼트 제거
     deactivate C1
 ```
+
 </details>
 
 <details>

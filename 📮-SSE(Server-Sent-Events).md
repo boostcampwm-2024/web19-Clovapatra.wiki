@@ -1,4 +1,4 @@
-# SSE(Server Sent Event)
+# SSE(Server Sent Events)
 
 ## SSE란?
 

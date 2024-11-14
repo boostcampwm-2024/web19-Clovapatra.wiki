@@ -73,6 +73,9 @@ sequenceDiagram
 
 <br>
 
+![create-and-join-room](https://github.com/user-attachments/assets/9f79edf5-6a03-48f0-abd8-c9a252d35d12)
+
+
 1. 방 만들기 버튼 클릭 시, 방 제목과 닉네임을 설정할 수 있는 방 생성 Dialog가 오픈되고, 방 제목과 닉네임을 입력 후 확인 버튼을 클릭하면 Game Server Socket과 Signaling Server Socket에 연결하고, gameSocket의 createRoom 이벤트를 emit 하는 메서드를 호출, signaligSocket의 joinRoom 이벤트를 emit 하는 메서드를 호출합니다.
 2. 클라이언트 측 렌더링에 필요한 데이터는 gameSocket을 통해서 받아와 Store에 저장 후 렌더링을 해주고 있습니다. 즉, createRoom에 대한 응답으로 게임방 데이터를 받아와서 방 목록 배열에 상태를 저장하고 방 목록 페이지에서 렌더링을 해줍니다.
 3. 여기서 문제는 “방 생성”이라는 이벤트를 통해 소켓이 연결되고 있어, 방 목록 페이지에 처음 진입한 사용자의 경우 저장된 상태가 없고, 방 목록 페이지에서 새로고침을 한 사용자의 경우 상태가 초기화되어 방 목록이 보이지 않게 됩니다.

@@ -73,7 +73,7 @@ sequenceDiagram
 
 <br>
 
-![create-and-join-room](https://github.com/user-attachments/assets/9f79edf5-6a03-48f0-abd8-c9a252d35d12)
+![create-and-join-room](https://github.com/user-attachments/assets/a7d20a24-77e4-4725-9298-fa79baa7ec2c)
 
 
 1. 방 만들기 버튼 클릭 시, 방 제목과 닉네임을 설정할 수 있는 방 생성 Dialog가 오픈되고, 방 제목과 닉네임을 입력 후 확인 버튼을 클릭하면 Game Server Socket과 Signaling Server Socket에 연결하고, gameSocket의 createRoom 이벤트를 emit 하는 메서드를 호출, signaligSocket의 joinRoom 이벤트를 emit 하는 메서드를 호출합니다.

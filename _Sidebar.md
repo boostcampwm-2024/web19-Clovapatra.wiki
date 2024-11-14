@@ -13,9 +13,11 @@
 
 <!-- 🌳 [Trouble Shooting]()  -->
 <!-- 🌳 [기술 공유]()  -->
+
 🛠️ [AGT - Automatic Git & Github Tool](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/%F0%9F%9B%A0%EF%B8%8F-AGT-%E2%80%90-Automatic-Git-&-Github-Tool)  
 📊 [WebRTC Mesh ‐ 트래픽 계산](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/%F0%9F%93%8A-WebRTC-Mesh-%E2%80%90-%ED%8A%B8%EB%9E%98%ED%94%BD-%EA%B3%84%EC%82%B0)  
 🎢 [WebRTC Mesh - 험난한 여정](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/%F0%9F%8E%A2-WebRTC-Mesh-%E2%80%90-%ED%97%98%EB%82%9C%ED%95%9C-%EC%97%AC%EC%A0%95)  
+📮 [SSE(Server Sent Events)](<https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/%F0%9F%93%AE-SSE(Server-Sent-Events)>)
 
 ## 회의록
 
@@ -30,7 +32,8 @@
 2️⃣ [2주차 멘토링 일지](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/Week2-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)  
 3️⃣ [3주차 멘토링 일지](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/Week3-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)  
 4️⃣ [4주차 멘토링 일지](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/Week4-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)  
-5️⃣ [5주차 멘토링 일지](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/Week5-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)  
+5️⃣ [5주차 멘토링 일지](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/Week5-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)
+
 <!-- 🖤 [멘토링 일지 템플릿]() -->
 
 ## 발표
@@ -40,5 +43,6 @@
 2️⃣ [2주차 발표](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/Week2-%EB%B0%9C%ED%91%9C)  
 3️⃣ [3주차 발표](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/Week3-%EB%B0%9C%ED%91%9C)  
 4️⃣ [4주차 발표](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/Week4-%EB%B0%9C%ED%91%9C)  
-5️⃣ [5주차 발표](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/Week5-%EB%B0%9C%ED%91%9C)  
+5️⃣ [5주차 발표](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/Week5-%EB%B0%9C%ED%91%9C)
+
 <!-- 🖤 [발표 템플릿]() -->

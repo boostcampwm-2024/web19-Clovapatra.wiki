@@ -1,5 +1,3 @@
-# SSE(Server Sent Events)
-
 ## SSE란?
 
 ![image.png](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*_myjox_VonllSTYQe1WQlg.png)

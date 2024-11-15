@@ -221,12 +221,12 @@ ICE 프로세스는 단계적으로 연결을 시도한다.
 - 먼저 자신의 로컬 네트워크 인터페이스 주소를 수집
 - 같은 네트워크에 있는 경우 이 주소로 직접 연결 시도
 
-1. **Server Reflexive Candidate (STUN을 통한 공인 주소) 수집**
+2. **Server Reflexive Candidate (STUN을 통한 공인 주소) 수집**
 
 - STUN 서버를 통해 NAT 뒤의 공인 IP:Port 확인
 - 다른 네트워크에 있지만 NAT 환경이 허용적인 경우 이 주소로 연결 시도
 
-1. **Relay Candidate (TURN 서버 주소) 수집**
+3. **Relay Candidate (TURN 서버 주소) 수집**
 
 - 위의 두 방법으로 연결이 안 되는 경우
 - 특히 Symmetric NAT 같은 제한적인 환경에서

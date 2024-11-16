@@ -1,7 +1,7 @@
 <div align="center">
   <h1>안녕! 클로바파트라</h1>
 
-![cool_doge](https://github.com/user-attachments/assets/6fdeaaf2-b1a2-48a7-b182-0fb90c997326)
+![image](https://github.com/user-attachments/assets/8001fa14-a691-4693-bd02-9aebd811f548)
 
 <a href="https://clovapatra.com">서비스 바로가기(https://clovapatra.com)</a>
 

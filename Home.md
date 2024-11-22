@@ -79,6 +79,7 @@
 ![시스템 아키텍처](https://github.com/user-attachments/assets/dc8c7236-9963-4d6a-b7e0-1346d24e8cb9)
 
 ```mermaid
+
 flowchart TB
     %% ===========================================
     %% 클라이언트 그룹 정의
@@ -157,10 +158,9 @@ flowchart TB
     %% 3. 데이터 저장소 연결
     GameServer <--> Redis
     GameServer <--> MySQL
-    SignalingServer <--> Redis
 
     %% 4. 서비스 간 연결
-    VoiceProcessing --> |음성 데이터 처리 결과| GameServer
+    VoiceProcessing <--> |음성 데이터 처리 요청 & 결과| GameServer
     GameServer <--> |게임 데이터| ClientGroup
 
     %% 5. 외부 API 연결

@@ -186,4 +186,17 @@ flowchart LR
 ```
 </details>
 
+---
+
+# 필요한 NCP 서비스 모음
+
+[Object Storage(FE 빌드 파일 배포)](https://www.ncloud.com/product/storage/objectStorage)  
+[Certificate Manager(Let's Encrypt, Certbot 대체)](https://www.ncloud.com/product/security/certificateManager)  
+[Load Balancer](https://www.ncloud.com/product/networking/loadBalancer)  
+[SourceBuild](https://www.ncloud.com/product/devTools/sourceBuild)  
+[Container Registry](https://www.ncloud.com/product/containers/containerRegistry)  
+[SourcePipeline](https://www.ncloud.com/product/devTools/sourcePipeline)  
+[Ncloud Kubernetes Service](https://www.ncloud.com/product/containers/nks)  
+
+
 

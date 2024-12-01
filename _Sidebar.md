@@ -38,8 +38,7 @@
 1️⃣ [1주차 멘토링 일지](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/Week1-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)  
 2️⃣ [2주차 멘토링 일지](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/Week2-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)  
 3️⃣ [3주차 멘토링 일지](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/Week3-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)  
-4️⃣ [4주차 멘토링 일지](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/Week4-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)  
-5️⃣ [5주차 멘토링 일지](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/Week5-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)
+4️⃣ [4주차 멘토링 일지](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/Week4-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)
 
 <!-- 🖤 [멘토링 일지 템플릿]() -->
 

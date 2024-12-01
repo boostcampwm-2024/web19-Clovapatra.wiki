@@ -9,7 +9,7 @@
 🔒 [Convention](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/Convention)  
 🌳 [Git Branch 전략](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/Git-Branch-%EC%A0%84%EB%9E%B5)
 
-# 개발 문서
+## 개발 문서
 
 <!-- 🌳 [Trouble Shooting]()  -->
 <!-- 🌳 [기술 공유]()  -->

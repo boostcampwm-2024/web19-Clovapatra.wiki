@@ -1,7 +1,5 @@
 <html>
 <body>
-<!--StartFragment--><h1>🚴‍♀️Redis로 게임방 관리 최적화: 효율적인 데이터 처리와 성능 개선</h1>
-<hr>
 <h2>🎯 <strong>도입: 왜 Redis인가?</strong></h2>
 <p>게임방 관리는 <strong>데이터의 저장, 검색, 정렬, 수정</strong> 작업이 빈번하게 이루어지는 영역입니다. 기존 방식은 성능 저하와 복잡한 유지보수 문제를 초래했지만, Redis는 이를 효과적으로 해결할 수 있는 강력한 도구입니다.</p>
 <p>이번 포스팅에서는 Redis를 활용하여 게임방 데이터를 최적화한 과정과 성과를 공유합니다. Redis의 <strong>Hash</strong>, <strong>Sorted Set</strong>, <strong>List</strong> 자료구조를 활용해 효율성과 확장성을 동시에 확보한 사례를 다룹니다.</p>
@@ -134,6 +132,6 @@ Retrieve Room Order | 200ms | 5ms
 <li><a href="https://redis.io/docs/data-types/lists/">Redis Documentation - Lists</a></li>
 <li><a href="https://github.com/your-repo">GitHub 테스트 코드</a>(진행중)</li>
 </ol>
-<p>Redis 최적화에 대해 더 궁금한 점이나 의견이 있으시다면 댓글로 공유해주세요! 😊</p>
+<p>Redis 최적화에 대해 더 궁금한 점이나 의견이 있으시다면 공유해주세요! 😊</p>
 <!-- notionvc: 5000f4a6-e9f8-402e-8c81-4f5453f584d9 --><!--EndFragment-->
 </body>

@@ -97,22 +97,6 @@ LRANGE recent_rooms 0 10  # 최근 생성된 10개의 방 조회
 </ul>
 <hr>
 <h2>📊 <strong>성능 비교: 기존 방식 vs Redis 최적화 (진행중)</strong></h2>
-<h3><strong>테스트 환경</strong></h3>
-<ul>
-<li>데이터: 10,000개의 방 정보</li>
-<li>작업: 방 정보 저장, 검색, 정렬 작업</li>
-</ul>
-<h3><strong>결과</strong></h3>
-
-작업 유형 | 기존 방식 평균 시간(ms) | Redis 최적화 평균 시간(ms)
--- | -- | --
-Save Room Info | 120ms | 8ms
-Search Room Name | 150ms | 10ms
-Retrieve Room Order | 200ms | 5ms
-
-<h3>그래프</h3>
-
-![redis_performance_comparison](https://github.com/user-attachments/assets/6c28f086-914a-43ee-94c0-30d1a70d4139)
 
 <hr>
 <h2>🏆 <strong>최적화 결과</strong></h2>
@@ -130,7 +114,6 @@ Retrieve Room Order | 200ms | 5ms
 <li><a href="https://redis.io/docs/data-types/hashes/">Redis Documentation - Hashes</a></li>
 <li><a href="https://redis.io/docs/data-types/sorted-sets/">Redis Documentation - Sorted Sets</a></li>
 <li><a href="https://redis.io/docs/data-types/lists/">Redis Documentation - Lists</a></li>
-<li><a href="https://github.com/your-repo">GitHub 테스트 코드</a>(진행중)</li>
 </ol>
 <p>Redis 최적화에 대해 더 궁금한 점이나 의견이 있으시다면 공유해주세요! 😊</p>
 <!-- notionvc: 5000f4a6-e9f8-402e-8c81-4f5453f584d9 --><!--EndFragment-->

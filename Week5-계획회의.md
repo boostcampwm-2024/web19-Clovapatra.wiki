@@ -3,7 +3,8 @@
 ### 월
 
 - 나현
-    - 게임 중 새로고침 Alert → 확인(새로고침)  `onbeforeunload`        
+    - 게임 중 새로고침 Alert → 확인(새로고침)  `onbeforeunload`
+      - 키보드 동작 토스트 메시지
     - 탈주/탈락 도장 찍기
 - 진성
     - isDead, isLeft

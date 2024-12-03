@@ -97,20 +97,6 @@ LRANGE recent_rooms 0 10  # 최근 생성된 10개의 방 조회
 </ul>
 <hr>
 <h2>📊 <strong>성능 비교: 기존 방식 vs Redis 최적화</strong></h2>
-<h3><strong>테스트 환경</strong></h3>
-<ul>
-<li>데이터: 10,000개의 방 정보</li>
-<li>작업: 방 정보 저장, 검색, 정렬 작업</li>
-</ul>
-<h3><strong>결과</strong></h3>
-
-작업 유형 | 기존 방식 평균 시간(ms) | Redis 최적화 평균 시간(ms)
--- | -- | --
-Save Room Info | 120ms | 8ms
-Search Room Name | 150ms | 10ms
-Retrieve Room Order | 200ms | 5ms
-
-![output](https://github.com/user-attachments/assets/f280bb23-2bb8-466f-b8e5-0f5ac92e5567)
 
 <hr>
 <h2>🏆 <strong>최적화 결과</strong></h2>

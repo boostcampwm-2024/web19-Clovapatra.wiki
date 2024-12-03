@@ -4,9 +4,9 @@
 
 # 기존 구조(개발용으로 단일 인스턴스로 구성)
 
-![시스템 아키텍처](https://github.com/user-attachments/assets/25683f10-1daa-41d8-a82f-5fe7f2b3f55f)
+![시스템 아키텍처](https://github.com/user-attachments/assets/47709499-895e-4155-aef2-7e77b4acd68d)
 
-![다이어그램](https://github.com/user-attachments/assets/b6140f06-01eb-41e8-b9e4-2686cfed0470)
+![다이어그램](https://github.com/user-attachments/assets/f5f7babd-a466-4542-988f-62cf09e5d618)
 
 
 ---

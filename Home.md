@@ -245,7 +245,6 @@ flowchart TB
     subgraph Storage["저장소"]
         direction TB
         Redis[(Redis)]
-        MySQL[(MySQL)]
     end
 
     %% ===========================================
@@ -262,7 +261,6 @@ flowchart TB
 
     %% 3. 데이터 저장소 연결
     GameServer <--> Redis
-    GameServer <--> MySQL
 
     %% 4. 서비스 간 연결
     VoiceProcessing <--> |음성 데이터 처리 요청 & 결과 반환| GameServer

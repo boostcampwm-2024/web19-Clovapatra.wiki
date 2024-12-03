@@ -182,95 +182,11 @@
 
 ## 🏛️ 시스템 아키텍처
 
-![시스템 아키텍처](https://github.com/user-attachments/assets/25683f10-1daa-41d8-a82f-5fe7f2b3f55f)
+![서비스 흐름도](https://github.com/user-attachments/assets/3a8f6a67-82bd-4c33-ae17-5c316a9a06ae)
 
-```mermaid
-flowchart TB
-    %% ===========================================
-    %% 클라이언트 그룹 정의
-    %% ===========================================
-    subgraph ClientGroup["클라이언트 그룹(Mesh)"]
-        direction LR
-        Client1["클라이언트 1"]
-        Client2["클라이언트 2"]
-        Client3["클라이언트 3"]
-        Client4["클라이언트 4"]
+![배포 파이프라인](https://github.com/user-attachments/assets/eda6f750-0cba-49ef-82ca-f1b9ca67382c)
 
-        %% P2P 연결
-        Client1 <--> |P2P WebRTC| Client2
-        Client1 <--> |P2P WebRTC| Client3
-        Client1 <--> |P2P WebRTC| Client4
-        Client2 <--> |P2P WebRTC| Client3
-        Client2 <--> |P2P WebRTC| Client4
-        Client3 <--> |P2P WebRTC| Client4
-    end
-
-    %% ===========================================
-    %% 시스템 컴포넌트 정의
-    %% ===========================================
-
-    %% 로드 밸런서
-    subgraph LoadBalancer["라우팅"]
-        direction TB
-        NGINXMain["NGINX"]
-    end
-
-    %% 게임 서버
-    subgraph GameServer["게임 서버 (NestJS)"]
-        direction TB
-        GameLogic["게임 로직"]
-        WebSocket["WebSocket 핸들러"]
-        GameState["게임 상태 관리"]
-    end
-
-    %% 시그널링 서버
-    subgraph SignalingServer["시그널링 서버 (Express)"]
-        direction TB
-        SignalingLogic["시그널링 로직"]
-        WebRTCHandler["WebRTC 핸들러"]
-    end
-
-    %% 음성 처리 서버 클러스터
-    subgraph VoiceProcessing["음성 처리 서버 (Express)<br/>클러스터"]
-        direction TB
-        VoiceServer1["음성 처리 서버 1"]
-        VoiceServer2["음성 처리 서버 2"]
-        VoiceServer3["음성 처리 서버 3"]
-    end
-
-    %% 외부 API
-    ClovaAPI["Clova Speech Recognition API"]
-
-    %% 저장소
-    subgraph Storage["저장소"]
-        direction TB
-        Redis[(Redis)]
-    end
-
-    %% ===========================================
-    %% 시스템 연결 정의
-    %% ===========================================
-
-    %% 1. 프론트엔드 연결
-    ClientGroup <--> |HTTPS| NGINXMain
-
-    %% 2. 로드 밸런서 연결
-    NGINXMain <--> |게임 트래픽| GameServer
-    NGINXMain <--> |시그널링 트래픽| SignalingServer
-    NGINXMain <--> |음성 트래픽| VoiceProcessing
-
-    %% 3. 데이터 저장소 연결
-    GameServer <--> Redis
-
-    %% 4. 서비스 간 연결
-    VoiceProcessing <--> |음성 데이터 처리 요청 & 결과 반환| GameServer
-    GameServer <--> |게임 데이터| ClientGroup
-
-    %% 5. 외부 API 연결
-    VoiceServer1 <--> |음성 인식 요청| ClovaAPI
-    VoiceServer2 <--> |음성 인식 요청| ClovaAPI
-    VoiceServer3 <--> |음성 인식 요청| ClovaAPI
-```
+![네트워크 구성도](https://github.com/user-attachments/assets/0f96bdc9-e761-43b0-91fd-c491b980649d)
 
 
 ### 주요 컴포넌트

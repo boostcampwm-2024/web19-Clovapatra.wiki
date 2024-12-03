@@ -118,7 +118,7 @@ Kubernetes(K8s)는 컨테이너화된 애플리케이션의 배포, 스케일링
 <details>
 <summary>클릭하여 아키텍처 다이어그램 보기 🖼️</summary>
 
-![1](https://github.com/user-attachments/assets/3a8f6a67-82bd-4c33-ae17-5c316a9a06ae)
+![서비스 흐름도](https://github.com/user-attachments/assets/3a8f6a67-82bd-4c33-ae17-5c316a9a06ae)
 
 </details>
 
@@ -129,7 +129,7 @@ Kubernetes(K8s)는 컨테이너화된 애플리케이션의 배포, 스케일링
 <details>
 <summary>클릭하여 배포 파이프라인 다이어그램 보기 🖼️</summary>
 
-![2](https://github.com/user-attachments/assets/eda6f750-0cba-49ef-82ca-f1b9ca67382c)
+![배포 파이프라인](https://github.com/user-attachments/assets/eda6f750-0cba-49ef-82ca-f1b9ca67382c)
 
 </details>
 
@@ -140,7 +140,7 @@ Kubernetes(K8s)는 컨테이너화된 애플리케이션의 배포, 스케일링
 <details>
 <summary>클릭하여 VPC와 Subnet 다이어그램 보기 🖼️</summary>
 
-![3](https://github.com/user-attachments/assets/0f96bdc9-e761-43b0-91fd-c491b980649d)
+![네트워크 구성도](https://github.com/user-attachments/assets/0f96bdc9-e761-43b0-91fd-c491b980649d)
 
 
 </details>

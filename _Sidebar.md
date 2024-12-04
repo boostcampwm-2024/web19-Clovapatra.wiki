@@ -23,6 +23,7 @@
 ⏳ [Socket 통신에서 비동기 작업 순서 보장 방법](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/%E2%8F%B3-Socket-%ED%86%B5%EC%8B%A0%EC%97%90%EC%84%9C-%EB%B9%84%EB%8F%99%EA%B8%B0-%EC%9E%91%EC%97%85-%EC%88%9C%EC%84%9C%EB%A5%BC-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%B3%B4%EC%9E%A5%ED%95%A0-%EC%88%98-%EC%9E%88%EC%9D%84%EA%B9%8C%3F)  
 📡 [Redis pub/sub를 활용한 SSE 적용기](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/%F0%9F%93%A1-Redis-pubsub%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-SSE-%EC%A0%81%EC%9A%A9%EA%B8%B0)  
 🏗️ [Naver Cloud Platform을 활용한 배포 전략](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/%E2%98%81%EF%B8%8FNaver-Cloud-Platform%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%EB%B0%B0%ED%8F%AC-%EC%A0%84%EB%9E%B5)   
+⚔️🚀 [부하 테스트: 단일 인스턴스 VS NKS](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/%E2%9A%94%EF%B8%8F%F0%9F%9A%80-%EB%B6%80%ED%95%98-%ED%85%8C%EC%8A%A4%ED%8A%B8:-%EB%8B%A8%EC%9D%BC-%EC%9D%B8%EC%8A%A4%ED%84%B4%EC%8A%A4-VS-NKS)   
 🚴‍♀️ [Redis로 게임방 관리 최적화: 효율적인 데이터 처리와 성능 개선](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/%F0%9F%9A%B4%E2%80%8D%E2%99%80%EF%B8%8FRedis%EB%A1%9C-%EA%B2%8C%EC%9E%84%EB%B0%A9-%EA%B4%80%EB%A6%AC-%EC%B5%9C%EC%A0%81%ED%99%94:-%ED%9A%A8%EC%9C%A8%EC%A0%81%EC%9D%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%B2%98%EB%A6%AC%EC%99%80-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0)
 
 

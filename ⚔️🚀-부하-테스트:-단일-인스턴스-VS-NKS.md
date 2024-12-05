@@ -88,7 +88,7 @@
 <details>
 <summary>📈 그래프 보기</summary>
 
-![에러율_변화](https://github.com/user-attachments/assets/a3a06ba8-7edb-47e2-a617-abe38cc264a4)
+![에러율_변화](https://github.com/user-attachments/assets/e92bee17-b4f4-413c-92ff-da693bcb2dee)
 ![응답시간_밀도](https://github.com/user-attachments/assets/e9e92a30-e0f1-4c54-b158-6bb0fc829ac0)
 ![응답시간_바이올린](https://github.com/user-attachments/assets/0dadcc22-798e-4f59-8101-7428de51d103)
 ![응답시간_분포](https://github.com/user-attachments/assets/55c0c258-a2b6-4c37-ba7b-1381a2c4cc0c)

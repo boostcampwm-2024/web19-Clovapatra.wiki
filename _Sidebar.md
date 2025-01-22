@@ -50,6 +50,6 @@
 2️⃣ [2주차 발표](https://github.com/boostcampwm-2024/web19-Clovapatra/wiki/Week2-%EB%B0%9C%ED%91%9C)  
 3️⃣ [3주차 발표](https://www.miricanvas.com/v/13xtn2o)  
 4️⃣ [4주차 발표](https://www.miricanvas.com/v/13xtn2o)  
-5️⃣ [최종 발표](https://github.com/user-attachments/files/18505513/Web19_._.pdf)
+5️⃣ [최종 발표](https://github.com/user-attachments/files/18505537/Web19_Clovapatra.pdf)
 
 <!-- 🖤 [발표 템플릿]() -->
